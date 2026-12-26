@@ -1,0 +1,31 @@
+﻿.版本 2
+
+.DLL命令 API热键监视, 整数型, , "GetAsyncKeyState", 公开, 例：如果真.API热键(#F10)≠0 -> 执行
+    .参数 键位值, 整数型, , 当这个键被按下，返回被按下的键位值
+
+.DLL命令 _DLL命令1008B_IsWindow, 逻辑型, , "IsWindow"
+    .参数 _参数1, 整数型
+
+.DLL命令 _DLL命令100C0_GetWindowThreadProcessId, 整数型, , "GetWindowThreadProcessId"
+    .参数 _参数1, 整数型
+    .参数 _参数2, 整数型, 传址
+
+.DLL命令 _DLL命令10040_AttachThreadInput, 整数型, , "AttachThreadInput"
+    .参数 _参数1, 整数型
+    .参数 _参数2, 整数型
+    .参数 _参数3, 逻辑型
+
+.DLL命令 _DLL命令10091_SetFocus, 整数型, , "SetFocus"
+    .参数 _参数1, 整数型
+
+.DLL命令 _DLL命令1319E_SendInput, 整数型, , "SendInput"
+    .参数 _参数1, 整数型
+    .参数 _参数2, _结构1318E, 传址
+    .参数 _参数3, 整数型
+
+.DLL命令 _取当前线程ID, 整数型, , "GetCurrentThreadId", 公开, 获取当前线程一个唯一的线程标识符(返回线程标识符)
+
+.DLL命令 _键码转换, 整数型, , "MapVirtualKeyA", 公开, 返回转换后的代码
+    .参数 wCode, 整数型, , 代码值
+    .参数 wMapType, 整数型, , 0--虚拟键码->扫描码；1--扫描码->虚拟键码；2-虚拟键码->ASCII值（未加Shift组合键）。
+

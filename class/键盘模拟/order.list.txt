@@ -1,0 +1,8 @@
+﻿_结构1318E
+_DLL命令10040_AttachThreadInput
+_DLL命令1008B_IsWindow
+_DLL命令10091_SetFocus
+_DLL命令100C0_GetWindowThreadProcessId
+_DLL命令1319E_SendInput
+_键码转换
+_取当前线程ID
